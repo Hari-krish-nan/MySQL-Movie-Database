@@ -1,0 +1,17 @@
+movie_id,title,release_year,duration,language,director_id
+1000,The Dark Knight,2008,152,English,101
+1001,Inception,2010,148,English,101
+1002,The Godfather,1972,175,English,102
+1003,Pulp Fiction,1994,154,English,103
+1004,Barbie,2023,114,English,104
+1005,Parasite,2019,132,Korean,105
+1006,Goodfellas,1990,145,English,106
+1007,Jurassic Park,1993,127,English,107
+1008,Alien,1979,117,English,108
+1009,Dune,2021,155,English,109
+1010,Titanic,1997,194,English,110
+1011,The Grand Budapest Hotel,2014,99,English,111
+1012,Seven Samurai,1954,207,Japanese,112
+1013,Psycho,1960,109,English,113
+1014,Fight Club,1999,139,English,114
+1015,Lost in Translation,2003,102,English,115

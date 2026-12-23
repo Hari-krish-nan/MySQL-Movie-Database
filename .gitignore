@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Python / Gradio / editor clutter
+__pycache__/
+.gradio/
+tempCodeRunnerFile.py
+Code.zip
+
+# Local credentials
+*.env
